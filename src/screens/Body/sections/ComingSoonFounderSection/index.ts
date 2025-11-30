@@ -1,0 +1,1 @@
+export { ComingSoonFounderSection } from "./ComingSoonFounderSection";

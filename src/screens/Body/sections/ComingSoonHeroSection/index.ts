@@ -1,0 +1,1 @@
+export { ComingSoonHeroSection } from "./ComingSoonHeroSection";
